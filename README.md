@@ -155,7 +155,6 @@ The findings demonstrate the value of combining public health data, statistical 
 
 * `README.md` — Project documentation.
 * `telehealthaccessparadox.ipynb` — Data collection, cleaning, statistical analysis, machine learning, and visualizations.
-* `telehealth_access_paradox_results.csv` — Final county-level analytical dataset.
 
 ## Disclaimer
 
