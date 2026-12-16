@@ -4,7 +4,7 @@
 
 ## Overview
 
-Telehealth is often proposed as a solution for mental health provider deserts, yet the counties lacking clinicians frequently lack reliable home internet. This project merges public health, socioeconomic, and workforce datasets across **2,956 U.S. counties** to measure how often broadband gaps and mental health provider shortages overlap—and whether those combined barriers track with higher poverty and depression prevalence.
+Telehealth is often proposed as a solution for mental health provider deserts, yet the counties lacking clinicians frequently lack reliable home internet. This project merges public health, socioeconomic, and workforce datasets across **2,956 U.S. counties** to measure how often broadband gaps and mental health provider shortages overlap and whether those combined barriers track with higher poverty and depression prevalence.
 
 ## Data Sources
 
